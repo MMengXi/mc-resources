@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Blessing Skin</title>
+    <link rel="shortcut icon" href="https://skin.prinzeugen.net/resources/assets/dist/images/favicon.ico">
+<link rel="icon" type="image/png" href="https://skin.prinzeugen.net/resources/assets/dist/images/favicon.ico" sizes="192x192">
+<link rel="apple-touch-icon" href="https://skin.prinzeugen.net/resources/assets/dist/images/favicon.ico" sizes="180x180">
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="csrf-token" content="KaWEobHkBF6XlDUl4oilLfKGHlDUUUNcsIAdOyjr">
+    <!-- App Styles -->
+    <!-- Bundled styles -->
+<link rel="stylesheet" href="https://skin.prinzeugen.net/resources/assets/dist/css/style.css?v=3.5.0">
+<!-- AdminLTE color scheme -->
+<link rel="stylesheet" href="https://skin.prinzeugen.net/resources/assets/dist/css/skins/skin-purple.min.css?v=3.5.0">
+
+    <link rel="stylesheet" href="https://skin.prinzeugen.net/resources/assets/dist/css/index.css?v=3.5.0">
+
+<!-- User custom styles -->
+<style>.transparent .container .navbar-header a,
+.transparent .container .navbar-collapse a,
+.transparent .container a.dropdown-toggle,
+.transparent .container span {
+    color: #f1f1f1 !important;
+}
+</style>
+<script src="https://skin.prinzeugen.net/resources/assets/dist/js/t.js" data-website-id="d6e9fe43-eaf1-41f8-b5d8-874bc52ee53a"></script></style>
+<script>var blessing = {"version":"3.5.0","update_source":"https:\/\/work.prinzeugen.net\/blessing-skin-server\/update.json","env":"production","debug":false,"timezone":"Asia\/Shanghai","locale":null,"fallback_locale":"en","base_url":"https:\/\/skin.prinzeugen.net","site_name":"Blessing Skin"};</script>
+<script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
+</head>
+
+<body class="hold-transition skin-purple layout-top-nav">
+
+    <div class="hp-wrapper" style="background-image: url('resources/assets/dist/images/bg2.jpg');">
+        <!-- Navigation -->
+        <header class="main-header transparent">
+            <nav class="navbar navbar-fixed-top">
+                <div class="container">
+                    <div class="navbar-header">
+                        <a href="https://skin.prinzeugen.net" class="navbar-brand">Blessing Skin</a>
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse pull-left" id="navbar-collapse">
+                        <ul class="nav navbar-nav">
+                            <li class="active"><a href="https://skin.prinzeugen.net">Homepage</a></li>
+                            <li><a href="https://skin.prinzeugen.net/skinlib">Skin Library</a></li>
+                        </ul>
+                    </div><!-- /.navbar-collapse -->
+                    <!-- Navbar Right Menu -->
+                    <div class="navbar-custom-menu">
+                        <ul class="nav navbar-nav">
+                            <!-- Language Menu -->
+<li class="dropdown">
+    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+        <i class="fa fa-language" aria-hidden="true"></i>
+        <span class="description-text">EN</span>
+        <span class="caret"></span>
+    </a>
+    <ul class="dropdown-menu" role="menu">
+                                                    <li class="locale" data-code="zh_CN">
+                    <a href="/?.json&amp;lang=zh_CN">中文 (简体)</a>
+                </li>
+                                                                                    <li class="locale" data-code="en">
+                    <a href="/?.json&amp;lang=en">English</a>
+                </li>
+                                            </ul>
+</li>
+
+                                                         <!-- User Account Menu -->
+                            <li class="dropdown user user-menu">
+                                <a href="https://skin.prinzeugen.net/auth/login" class="btn btn-login">Log In</a>
+                            </li>
+                                                    </ul>
+                    </div><!-- /.navbar-custom-menu -->
+                </div><!-- /.container-fluid -->
+            </nav>
+        </header>
+
+        <div class="container">
+            <div class="splash">
+                <h1 class="splash-head">Blessing Skin</h1>
+                <p class="splash-subhead">
+                    开源的 PHP Minecraft 皮肤站
+                </p>
+                <p>
+                                                                    <a href="https://skin.prinzeugen.net/auth/register" id="btn-register" class="button">Register Now</a>
+                                                            </p>
+            </div>
+        </div> <!--/ .container -->
+    </div><!--/ #headerwrap -->
+
+    <!-- INTRO WRAP -->
+    <div id="intro">
+        <div class="container">
+            <div class="row text-center">
+                <h1>Features</h1>
+                <br>
+                <br>
+                <div class="col-lg-4">
+                    <i class="fa fa-users" aria-hidden="true"></i>
+                    <h3>Multi Player</h3>
+                    <p>You can add multiple players with only one account.</p>
+                </div>
+                <div class="col-lg-4">
+                    <i class="fa fa-share-alt" aria-hidden="true"></i>
+                    <h3>Sharing</h3>
+                    <p>Explore the skin library, send a "like" and share them with your friends.</p>
+                </div>
+                <div class="col-lg-4">
+                    <i class="fa fa-cloud" aria-hidden="true"></i>
+                    <h3>Free</h3>
+                    <p>It is free forever. No ads. No subscription fees.</p>
+                </div>
+            </div>
+            <br>
+        </div> <!--/ .container -->
+    </div><!--/ #introwrap -->
+
+    <div id="footerwrap">
+        <div class="container">
+            <div class="col-lg-6">
+                Blessing Skin provides the service of uploading and hosting Minecraft skins. By coordinating with skin mods (e.g. CustomSkinLoader), you can choose skin and cape for your game character, and make it visible to other players in Minecraft.
+            </div>
+
+            <div class="col-lg-6">
+                <a href="https://skin.prinzeugen.net/auth/register" id="btn-register" class="button">Join Us</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="copyright">
+        <!-- Designed by Pratt -->
+        <div class="container">
+            <!-- YOU CAN NOT MODIFIY THE COPYRIGHT TEXT W/O PERMISSION -->
+            <div id="copyright-text" class="pull-right hidden-xs">
+                Powered with ❤ by <a href="https://github.com/printempw/blessing-skin-server">Blessing Skin Server</a>.
+            </div>
+            <!-- Default to the left -->
+            <strong>Copyright © 2024 <a href="https://skin.prinzeugen.net">Blessing Skin</a></strong>
+<span> | </span>
+<a target="_blank" href="https://skin.prinzeugen.net/terms-and-conditions/">Terms</a>
+<span> | </span>
+<a target="_blank" href="https://skin.prinzeugen.net/privacy-policy/">Privacy</a>
+        </div>
+    </div>
+
+    <!-- App Scripts -->
+    <script type="text/javascript" src="https://skin.prinzeugen.net/resources/assets/dist/js/app.js?v=3.5.0"></script>
+
+<script type="text/javascript" src="https://skin.prinzeugen.net/resources/lang/en/locale.js"></script>
+
+
+
+<!-- User custom scripts -->
+<script type="text/javascript">$('#score').each(function () {
+  $(this).prop('counter',0).animate({
+    counter: $(this).text()
+  }, {
+    duration: 1300, // 动画持续时间，单位毫秒
+    easing: 'swing',
+    step: function (now) {
+      $(this).text(Math.ceil(now));
+    }
+  });
+});
+
+var maintenanceMsg = '<div class="callout callout-success">由于受到不明大流量攻击，本站已加强部分防护措施，正常使用应该没有影响。如果出现被规则误杀的情况，可以联系：<a href="mailto:underattack2@prinzeugen.net">underattack2@prinzeugen.net</a></div>';
+
+maintenanceMsg += '<div class="callout callout-info">使用本站服务，即表示您确认已阅读并同意本站的<a target="_blank" href="https://skin.prinzeugen.net/privacy-policy/">隐私政策</a>和<a target="_blank" href="https://skin.prinzeugen.net/terms-and-conditions/">服务条款</a>。</div>';
+
+// 登录页面提示
+if ($('#login-button').length > 0) {
+  $('.login-box').append('<div class="login-box-body">'+maintenanceMsg+'<p>如果你是之前 v2.x 版本演示站的老用户，直接用当时注册使用的用户名和密码登录即可。</p></div>');
+}
+// 注册页面提示
+if ($('#register-button').length > 0) {
+  $('.register-box').append('<div class="register-box-body">'+maintenanceMsg+'</div>');
+}
+// 找回密码页面提示
+if ($('#forgot-button').length > 0) {
+  $('.login-box').append('<div class="login-box-body"><div class="callout callout-info">手动发邮件时请写明来意，不要发送无主题的电子邮件，否则将被自动忽略。不需要在邮件中指定新密码，该账户会被重置为随机密码。（2021/11）</div><p>如果你没有收到邮件，请检查你的垃圾邮件文件夹。如果还是不行，你也可以<strong>【使用你的注册邮箱】</strong>发一封请求重置密码的邮件给 <a href="mailto:underattack2@prinzeugen.net">underattack2@prinzeugen.net</a>，我会帮你手动重置密码。</p></div>');
+}
+</script>
+</script>
+
+
+    <script type="text/javascript">
+
+        function changeWrapperHeight() {
+            var btn = $('p a.button');
+            var bottom = btn.offset().top + btn.height() + 80;
+
+            if (bottom > $(window).height()) {
+                $('.hp-wrapper').height(bottom + 'px');
+            } else {
+                $('.hp-wrapper').height($(window).height() + 'px');
+            }
+        }
+
+        function changeHeaderTransparency() {
+            if ($(window).scrollTop() >= ($(window).height() * 2 / 3)) {
+                $('.main-header').removeClass('transparent');
+            } else {
+                $('.main-header').addClass('transparent');
+            }
+        }
+
+        $(window)
+            .scroll(changeHeaderTransparency)
+            .ready(changeWrapperHeight)
+            .resize(function () {
+                isMobileBrowserScrolling() ? null : changeWrapperHeight();
+            });
+    </script>
+</body>
+</html>

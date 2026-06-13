@@ -1,0 +1,8 @@
+{
+  "id" : "4a8e6ba461bc43bfb7173ecc60efbd71",
+  "name" : "foxbert",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTYxMzI4NTAwOTc2MCwKICAicHJvZmlsZUlkIiA6ICI0YThlNmJhNDYxYmM0M2JmYjcxNzNlY2M2MGVmYmQ3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJmb3hiZXJ0IiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I3NjM0ZmJlMzgyNGExZTYwZWEyM2NjN2QzOWNiMWEyNzZkMTE1MTZkYjZmZTU2NzQ3NGRlMjdiYzdhMzZiZDYiCiAgICB9CiAgfQp9"
+  } ]
+}

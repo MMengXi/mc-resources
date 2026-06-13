@@ -1,0 +1,9 @@
+{
+  "id" : "d74fd4ea21f0463693c80d7a1a338728",
+  "name" : "Chinaboy",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc4MDkyMTMyMjMwMSwKICAicHJvZmlsZUlkIiA6ICJkNzRmZDRlYTIxZjA0NjM2OTNjODBkN2ExYTMzODcyOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDaGluYWJveSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84Y2EwZDFkZDkzOWRjZmVjNzQ1MDQ1NGFkMmFiYjE2MTNlZTdhMmM5NjkwYjNlZjM3MTNiMjMyYWVmMTYwMGVhIgogICAgfQogIH0KfQ=="
+  } ],
+  "profileActions" : [ ]
+}
